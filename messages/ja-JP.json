@@ -82,7 +82,7 @@
 	"task_card_status_completed": "完了",
 	"task_card_summary": "{count} 件 / 合計 ¥{amount}",
 	"task_card_no_journal": "AI 応答が未解析または解析不能です。",
-	"task_card_untitled": "（タイトル未設定）",
+	"task_card_untitled": "(タイトル未設定)",
 	"task_list_error": "タスク一覧の読み込みに失敗しました: {detail}",
 	"task_detail_status_pending": "ステータス: 仕訳途中",
 	"task_detail_status_completed": "ステータス: 完了",
